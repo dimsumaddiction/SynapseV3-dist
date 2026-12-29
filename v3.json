@@ -1,0 +1,197 @@
+{
+  "version": "1.0.1",
+  "files": [
+    {
+      "name": "MQXNY2zj91r.exe",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/MQXNY2zj91r.exe",
+      "destination": "bin",
+      "sha256": "cccff6b2d37818344d417bff014b67e23908ee379a3151077fe0ed799d7b22e7"
+    },
+    {
+      "name": "qx8r9Dcan.bin",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/qx8r9Dcan.bin",
+      "destination": "bin",
+      "sha256": "df392f8683cc78c9fe24112de7a417b3eaf5fd36f6e4f0c9f18726d86291e354"
+    },
+    {
+      "name": "tUixdkfv6.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/tUixdkfv6.dll",
+      "destination": "bin",
+      "sha256": "08a9886f76fa1f3fc5afe7934b468d5533d4d627876a51114603ad9e633560b1"
+    },
+    {
+      "name": "tbZVM7FJq.exe",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/tbZVM7FJq.exe",
+      "destination": "bin",
+      "sha256": "bd94f486d301f4175e5436076b562e860d3da5e615f7d25982d6f98dc5a342c4"
+    },
+    {
+      "name": "yx7YgIDFuxPc2j.bin",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/yx7YgIDFuxPc2j.bin",
+      "destination": "bin",
+      "sha256": "a6e611be97cf2aa854880f56f61979775a4d83b04f69c741b4231e9420682173"
+    },
+    {
+      "name": "d3dcompiler_47.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/d3dcompiler_47.dll",
+      "destination": "bin",
+      "sha256": "5653bc7b0e2701561464ef36602ff6171c96bffe96e4c3597359cd7addcba88a"
+    },
+    {
+      "name": "ffmpeg.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/ffmpeg.dll",
+      "destination": "bin",
+      "sha256": "1714bb1ad44222e31c9a147d3f9f39b5fafe168bd86556df936e6db7c429d244"
+    },
+    {
+      "name": "formatter.exe",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/formatter.exe",
+      "destination": "bin",
+      "sha256": "332632c7951030e99e82fb1b1249b87e3213a6bcda6fe9c4ffa52c7b455d8c3c"
+    },
+    {
+      "name": "libEGL.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/libEGL.dll",
+      "destination": "bin",
+      "sha256": "6ec47c1d45c44e6a534016ac357ace50b599fe105d85044a0a57ebb52755c5bb"
+    },
+    {
+      "name": "libGLESv2.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/libGLESv2.dll",
+      "destination": "bin",
+      "sha256": "15783db9a3f23ce24c306bc0b938c98fba17a653e79cf56561b2c63d910dcd94"
+    },
+    {
+      "name": "vk_swiftshader.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/vk_swiftshader.dll",
+      "destination": "bin",
+      "sha256": "46f6b36ffce2eb817ee786357e401d5b88c1f97bb2ac62536649cb030613c323"
+    },
+    {
+      "name": "vulkan-1.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/vulkan-1.dll",
+      "destination": "bin",
+      "sha256": "c1f966c0a1cc3d450afa6e21630a393c409ea5508f2dcdd5d20a661376430afc"
+    },
+    {
+      "name": "libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/libsx_library.dll",
+      "destination": "bin",
+      "sha256": "aaf43a45b1bbd95909e0db5b76eeeb40cf082493173a16eba5d940a96d079005"
+    },
+    {
+      "name": "Synapse.Dev.cmd",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/Synapse.Dev.cmd",
+      "destination": "",
+      "sha256": "f78d43f18808895efe91efa8d63dfead8e29b5eb687fc1a5dcc5048d1f93bca7"
+    },
+    {
+      "name": "concrt140.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/concrt140.dll",
+      "destination": "bin/lsp",
+      "sha256": "b3fdb569b567c2b82369c1dbbac1b6c5bbd74b5e03d2357491985be064dfeff7"
+    },
+    {
+      "name": "lsp-ws-proxy.exe",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/lsp-ws-proxy.exe",
+      "destination": "bin/lsp",
+      "sha256": "d45803ccbeb1b8b1431c2d1fc0d792c570f39ab68fa9eae164821b14125853d6"
+    },
+    {
+      "name": "lua-language-server.exe",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/lua-language-server.exe",
+      "destination": "bin/lsp",
+      "sha256": "0343156936cbfb5efb614d94d1e0bd7629a31d84c1794b50c4f26c338651e4ab"
+    },
+    {
+      "name": "msvcp140_1.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/msvcp140_1.dll",
+      "destination": "bin/lsp",
+      "sha256": "5c27f359ba7f801f283e1c49d4cc668b6c1505d424b15dfa42d879f57a1f5fdb"
+    },
+    {
+      "name": "msvcp140_2.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/msvcp140_2.dll",
+      "destination": "bin/lsp",
+      "sha256": "36989971c020461cebb0777318272a1cf49b6b1a0ae55c87d7cba3d55fd1f407"
+    },
+    {
+      "name": "msvcp140_atomic_wait.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/msvcp140_atomic_wait.dll",
+      "destination": "bin/lsp",
+      "sha256": "b3c793966c992a1489cca247828a2e33790f4adad51f1ad04033f0eb5b09fdd5"
+    },
+    {
+      "name": "msvcp140_codecvt_ids.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/msvcp140_codecvt_ids.dll",
+      "destination": "bin/lsp",
+      "sha256": "ad8627ab2af003e47f62ed2b4e41460cd4b66b06b63f573456f2db41d60ad180"
+    },
+    {
+      "name": "msvcp140.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/msvcp140.dll",
+      "destination": "bin/lsp",
+      "sha256": "7c4ce9d6bfcd6d9db4eef4e75ecdcf5a8e5320106e80f1eca617439fa43f33e8"
+    },
+    {
+      "name": "vcruntime140_1.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/vcruntime140_1.dll",
+      "destination": "bin/lsp",
+      "sha256": "1554b5802968fdb2705a67cbb61585e9560b9e429d043a5aa742ef3c9bbfb6bf"
+    },
+    {
+      "name": "vcruntime140.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/vcruntime140.dll",
+      "destination": "bin/lsp",
+      "sha256": "ded5adaa94341e6c62aea03845762591666381dca30eb7c17261dd154121b83e"
+    },
+    {
+      "name": "env.luau",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/env.luau",
+      "destination": "bin/lsp/def",
+      "sha256": "d5751927ae82c273ca73a0a8ab78594244b8b1accca1e3d8530b011ced707b40"
+    },
+    {
+      "name": "meta.luau",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/meta.luau",
+      "destination": "bin/lsp/def",
+      "sha256": "a5df3a8c44f784c16f856b9d0eba4b3969d06f3a3d45763270d91d86a8e3c80d"
+    },
+    {
+      "name": "synapse.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/synapse.json",
+      "destination": "bin/lsp/def",
+      "sha256": "0e1373370211a0010c716c26ffcab9ef633ededa6ace8d3da45abf719436b69b"
+    },
+    {
+      "name": "synapse.luau",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/synapse.luau",
+      "destination": "bin/lsp/def",
+      "sha256": "b9ee01beaab1456e87013bd4d03d82bafc19978ed4a5aa86209595bda285f859"
+    },
+    {
+      "name": "roact.luau",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/roact.luau",
+      "destination": "bin/lsp/def/3rd",
+      "sha256": "b723013b8ffad7027432b9c2747f568539c8485292ed9cc768c2f4fed0d742ed"
+    },
+    {
+      "name": "roactrodux.luau",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/roactrodux.luau",
+      "destination": "bin/lsp/def/3rd",
+      "sha256": "840d2f7aa40bf625f43b37eeedb97503ef6d1bef5bf0681bedc52c513a16e884"
+    },
+    {
+      "name": "rodux.luau",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/rodux.luau",
+      "destination": "bin/lsp/def/3rd",
+      "sha256": "ecb2b5c5bea40b2df59b78f174a884038539b15d7a77ba8086e0cbda8eed1ab7"
+    },
+    {
+      "name": "testez.luau",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/testez.luau",
+      "destination": "bin/lsp/def/3rd",
+      "sha256": "df0d311fa3dd7f66d73d101f8412e654067f10ce719bd2ee7a37961485b5bff1"
+    }
+  ]
+}
