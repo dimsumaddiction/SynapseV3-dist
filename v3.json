@@ -1,5 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.6",
+  "notes": "- New updates now install while Synapse is open, with the progress in the bottom right.\n- Everything your scripts print shows up in the console again.\n- The changelog shows what is new.",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -75,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.4/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.6/libsx_library.dll",
       "destination": "bin",
-      "sha256": "9995a844173bab0edd7524c67dbfc2b31012b16ddc33f242fd9e21400ca9f8d6"
+      "sha256": "514f18c64f170298a531ed5bba6960057da564c4b871086137ca10b966623098"
     },
     {
       "name": "Synapse.Dev.cmd",
