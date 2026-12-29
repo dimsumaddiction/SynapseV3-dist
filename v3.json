@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -75,9 +75,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.3/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.4/libsx_library.dll",
       "destination": "bin",
-      "sha256": "148f0159c804b066457461efd4ed3fea9ed3cefdc1c74a0a296ec75b6405d77a"
+      "sha256": "9995a844173bab0edd7524c67dbfc2b31012b16ddc33f242fd9e21400ca9f8d6"
     },
     {
       "name": "Synapse.Dev.cmd",
