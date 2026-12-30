@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "notes": "- Faster and better decompiler: real variable and function names, cleaner code\n- Scripts decompiled by older versions are done again\n- Removed the reload message on the Plugins page",
+  "version": "1.0.11",
+  "notes": "- Fixed Save Place not saving anything\n- Much faster script decompiling when saving a place\n- Save Place shows its progress, and is cancelled when the game closes\n- The update check stays in the Tasks bar long enough to read",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.10/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.11/libsx_library.dll",
       "destination": "bin",
-      "sha256": "752904367bac4159d714ff3de799ba3667848ffb39729db93af354a015af90e4"
+      "sha256": "e9ee0524575581f83075b5574d628985a52b71233254c5ff75335c4a6bc0b6e7"
     },
     {
       "name": "Synapse.Dev.cmd",
