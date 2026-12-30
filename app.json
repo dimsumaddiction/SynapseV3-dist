@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "notes": "- Health check\n- Pro: projects online, pre-release builds and a checkmark\n- Fixed turning plugins off",
+  "version": "1.0.10",
+  "notes": "- Faster and better decompiler: real variable and function names, cleaner code\n- Scripts decompiled by older versions are done again\n- Removed the reload message on the Plugins page",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.9/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.10/libsx_library.dll",
       "destination": "bin",
-      "sha256": "4070668398096f9fea713ff42378fde838ab786bc6eb081adc7380576ebdd710"
+      "sha256": "752904367bac4159d714ff3de799ba3667848ffb39729db93af354a015af90e4"
     },
     {
       "name": "Synapse.Dev.cmd",
