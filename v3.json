@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "notes": "- Fixed Save Place not saving anything\n- Much faster script decompiling when saving a place\n- Save Place shows its progress, and is cancelled when the game closes\n- The update check stays in the Tasks bar long enough to read",
+  "version": "1.0.12",
+  "notes": "- GitHub Gists are now saved to GitHub while you edit them\n- Gists that were changed on the website are never overwritten by themselves\n- Synapse tells you when GitHub refuses to save a gist",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.11/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.12/libsx_library.dll",
       "destination": "bin",
-      "sha256": "e9ee0524575581f83075b5574d628985a52b71233254c5ff75335c4a6bc0b6e7"
+      "sha256": "75d60a24ba84d46220c48ac2a27571739cdb10a5b6caea041c605b82437a9aaf"
     },
     {
       "name": "Synapse.Dev.cmd",
