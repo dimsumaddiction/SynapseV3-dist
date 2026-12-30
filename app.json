@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "notes": "- GitHub Gists are now saved to GitHub while you edit them\n- Gists that were changed on the website are never overwritten by themselves\n- Synapse tells you when GitHub refuses to save a gist",
+  "version": "1.0.13",
+  "notes": "- SynapseAI: Choose your provider: OpenAI, Claude, Gemini, OpenRouter, Groq, Ollama or your own\n- SynapseAI: Works again, the old model was shut down\n- API: Faster base64 and hex, and big syn.crypt calls no longer time out\n- Fixed the game freezing for a moment every second\n- Fixed a crash when closing Synapse right after opening it",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.12/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.13/libsx_library.dll",
       "destination": "bin",
-      "sha256": "75d60a24ba84d46220c48ac2a27571739cdb10a5b6caea041c605b82437a9aaf"
+      "sha256": "4b5e60ea0b9d5085c97bae7ff882364e0492ee5549c9b45492ef9c979fb0e282"
     },
     {
       "name": "Synapse.Dev.cmd",
