@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "notes": "- Fixed lag and lost connections in game, which could even crash the PC.",
+  "version": "1.0.8",
+  "notes": "- Fixed lag and lost connections in game, which could even crash the PC. (1.0.7)\n- Removed leftover build info from the program.",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.7/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.8/libsx_library.dll",
       "destination": "bin",
-      "sha256": "098f3f59ff670745c700bde0bb2d4c241f28174900afbc4a84173ff5fce83ea1"
+      "sha256": "8dcda6b745c65f5cbfba158e34fe1ed2292e6dc9e0257ff6783961d72ee7d324"
     },
     {
       "name": "Synapse.Dev.cmd",
