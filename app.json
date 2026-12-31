@@ -81,12 +81,6 @@
       "sha256": "666bacc07f146abc27e38c9803f63d295f083ff780119265218eb75aa57a2a78"
     },
     {
-      "name": "Synapse.Dev.cmd",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/Synapse.Dev.cmd",
-      "destination": "",
-      "sha256": "f78d43f18808895efe91efa8d63dfead8e29b5eb687fc1a5dcc5048d1f93bca7"
-    },
-    {
       "name": "concrt140.dll",
       "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.1/concrt140.dll",
       "destination": "bin/lsp",
