@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15",
-  "notes": "- Fixed saved places that wouldn't open in Studio in games with voice chat\n- Fixed saves that could end up as 0 KB\n- Fixed Decompile Scripts when saving a place\n- Saving now tells you what went wrong instead of getting stuck",
+  "version": "1.0.16",
+  "notes": "- Logging in is safer now\n- You can delete your account, and see what we store, at synsupport.pages.dev/account\n- Signing up inside Synapse logs you in right away\n- Classic layout: Packages is in the menu now, like the other pages",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.15/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.16/libsx_library.dll",
       "destination": "bin",
-      "sha256": "2aceb6f593cefcb8798d88e140b765e0eb15432536cb1fea9a7fc2ce6165d270"
+      "sha256": "666bacc07f146abc27e38c9803f63d295f083ff780119265218eb75aa57a2a78"
     },
     {
       "name": "Synapse.Dev.cmd",
