@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13",
-  "notes": "- SynapseAI: Choose your provider: OpenAI, Claude, Gemini, OpenRouter, Groq, Ollama or your own\n- SynapseAI: Works again, the old model was shut down\n- API: Faster base64 and hex, and big syn.crypt calls no longer time out\n- Fixed the game freezing for a moment every second\n- Fixed a crash when closing Synapse right after opening it",
+  "version": "1.0.14",
+  "notes": "- Fixed Synapse closing when you hop to another server\n- Several games at once: another account's game gets its own place in Synapse\n- Ten new plugins: Stop, Run selection, Error lines, Game autocomplete, Game snapshots, Game memory, Tab history, Tools to editor, Script warnings and Script settings\n- Packages, an experimental setting: scripts can use shared code from GitHub\n- Scripts can add their own buttons to Synapse\n- Sounds when a game connects or disconnects, you fold a list or pick a game. You can turn them off in Settings\n- GitHub: log in and out in Settings\n- Port Bridge: finds more executors, and you can choose a folder yourself",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.13/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/libsx_library.dll",
       "destination": "bin",
-      "sha256": "4b5e60ea0b9d5085c97bae7ff882364e0492ee5549c9b45492ef9c979fb0e282"
+      "sha256": "fe1c1263d9b7ac3a485c602525a53097e279e1a192616e5a6cfbee34d789e04e"
     },
     {
       "name": "Synapse.Dev.cmd",
@@ -220,6 +220,24 @@
     },
     {
       "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/error-lines.index.js",
+      "destination": "plugins/error-lines",
+      "sha256": "acc228b6e31ba5dccd8a0f4ee7abb51dbff88eae283c6f26c27262f930d14f51"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/error-lines.plugin.json",
+      "destination": "plugins/error-lines",
+      "sha256": "16baf2f90930e2b7d70b75f8ee7adbb196a9de8d484c603ae0eadf58adec219b"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/error-lines.window.js",
+      "destination": "plugins/error-lines",
+      "sha256": "1fc6b61f928254fc9f6bc8e446998d98526ba7b93cccbce334e3f9e927aa6d3e"
+    },
+    {
+      "name": "index.js",
       "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.2/example.index.js",
       "destination": "plugins/example",
       "sha256": "2f40213e6a1c6b8bc0592391623ed719ccbd57b1e0348ff631479d105d912c9f"
@@ -229,6 +247,60 @@
       "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.2/example.plugin.json",
       "destination": "plugins/example",
       "sha256": "24fb964ec07607e73741cf50155588da141f72c38dceb645115db67941c4e57a"
+    },
+    {
+      "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-autocomplete.index.js",
+      "destination": "plugins/game-autocomplete",
+      "sha256": "acc228b6e31ba5dccd8a0f4ee7abb51dbff88eae283c6f26c27262f930d14f51"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-autocomplete.plugin.json",
+      "destination": "plugins/game-autocomplete",
+      "sha256": "6ffd134d26f0ee0eaf9c863a9277db0f6008548d96435d18eb1cb2d0e67ad107"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-autocomplete.window.js",
+      "destination": "plugins/game-autocomplete",
+      "sha256": "6edfaffe0a4a56945b4008add0dd5415ede7808829a792d63a892e8fed273433"
+    },
+    {
+      "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-memory.index.js",
+      "destination": "plugins/game-memory",
+      "sha256": "0260ee2ac8ebf6881061b4b22b102692f5c73d93f903ce1d0f6b3761bba15473"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-memory.plugin.json",
+      "destination": "plugins/game-memory",
+      "sha256": "14e234445b79761b690e198699e1afbb653e8d8a179d45d3699448075da4a05a"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-memory.window.js",
+      "destination": "plugins/game-memory",
+      "sha256": "fa51bcb3ce2c8767d5af562f3204a244f0cbf3d9799f8cbe0436d83307611cca"
+    },
+    {
+      "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-snapshots.index.js",
+      "destination": "plugins/game-snapshots",
+      "sha256": "acc228b6e31ba5dccd8a0f4ee7abb51dbff88eae283c6f26c27262f930d14f51"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-snapshots.plugin.json",
+      "destination": "plugins/game-snapshots",
+      "sha256": "7b921c797645b0d6d587304e8bb08fe916a4f453e77573a02c9cfd0fd0cb41cd"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/game-snapshots.window.js",
+      "destination": "plugins/game-snapshots",
+      "sha256": "d4bb1bae32c33f7727595fcf3fb9c3aefd4fb95ed1d234529beea621cf3ed339"
     },
     {
       "name": "index.js",
@@ -256,6 +328,42 @@
     },
     {
       "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/run-selection.index.js",
+      "destination": "plugins/run-selection",
+      "sha256": "acc228b6e31ba5dccd8a0f4ee7abb51dbff88eae283c6f26c27262f930d14f51"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/run-selection.plugin.json",
+      "destination": "plugins/run-selection",
+      "sha256": "721f765cf1723e0ff50976ef1f243f3fac23eaad4698394d53a4aaf1593bf594"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/run-selection.window.js",
+      "destination": "plugins/run-selection",
+      "sha256": "7c858e699a54b15ec059428ade9298fcd89ab44d0b2b9b6a325892b22b9c0fdf"
+    },
+    {
+      "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/script-settings.index.js",
+      "destination": "plugins/script-settings",
+      "sha256": "c36fd54a0313212cc36dfa26569993d5217789c5252d4c6adba170055095a126"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/script-settings.plugin.json",
+      "destination": "plugins/script-settings",
+      "sha256": "d927d95c100a9abe243e95e7cd3b00b14616ff746c67d1cfbc4d18df3acc3f21"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/script-settings.window.js",
+      "destination": "plugins/script-settings",
+      "sha256": "520d5dce3becf37565e0b7423a77d5e2f93dfefb0bd70644c65fb5e166489b0e"
+    },
+    {
+      "name": "index.js",
       "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.2/script-tools.index.js",
       "destination": "plugins/script-tools",
       "sha256": "27a5d03a35808b2c2527e57b3265d32f9e59a5eb10b1833f3221831e7ff659e7"
@@ -265,6 +373,24 @@
       "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.2/script-tools.plugin.json",
       "destination": "plugins/script-tools",
       "sha256": "09454f3e68c4355dfc7e2f716be73fb9e5059588ed540eb0c041806834eba2b9"
+    },
+    {
+      "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/script-warnings.index.js",
+      "destination": "plugins/script-warnings",
+      "sha256": "acc228b6e31ba5dccd8a0f4ee7abb51dbff88eae283c6f26c27262f930d14f51"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/script-warnings.plugin.json",
+      "destination": "plugins/script-warnings",
+      "sha256": "41df2abb87417b5a09f2a7edff3c13e53644bd5f56e6a0f2b8101fa9c2444fdc"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/script-warnings.window.js",
+      "destination": "plugins/script-warnings",
+      "sha256": "b237179b0d4fe4e4e19658d4b86d864c50576db20fda6983d80c94ef3ad3836b"
     },
     {
       "name": "index.js",
@@ -280,6 +406,42 @@
     },
     {
       "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/stop.index.js",
+      "destination": "plugins/stop",
+      "sha256": "acc228b6e31ba5dccd8a0f4ee7abb51dbff88eae283c6f26c27262f930d14f51"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/stop.plugin.json",
+      "destination": "plugins/stop",
+      "sha256": "121ccdbc14cb006fee9ee3c1b6dc663dd88e86030a1a5320ee9c2b3a103d6ec2"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/stop.window.js",
+      "destination": "plugins/stop",
+      "sha256": "c56e951e437720127517b782f712ac5fffa6441690f4830928b33629bb3e8e7c"
+    },
+    {
+      "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/tab-history.index.js",
+      "destination": "plugins/tab-history",
+      "sha256": "e8b691d4911505ef85e8f5b234aac0d01c2b4803fa8edb864f30300ca6b19da6"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/tab-history.plugin.json",
+      "destination": "plugins/tab-history",
+      "sha256": "de5adac79b64198038e696d545da693fe9c192a499db161e22f2a2b25a73c8ce"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/tab-history.window.js",
+      "destination": "plugins/tab-history",
+      "sha256": "c2008fb73a5bcf0e4f8b52ed4dc7c6ec27cca230d19cdfbd4bbffd3a923a3d88"
+    },
+    {
+      "name": "index.js",
       "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.2/tab-tools.index.js",
       "destination": "plugins/tab-tools",
       "sha256": "c928c4e134277ae4cf027eb83f5e6376f3d9e4bcb320856a1b95a91c2659d83b"
@@ -289,6 +451,24 @@
       "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.2/tab-tools.plugin.json",
       "destination": "plugins/tab-tools",
       "sha256": "6b6954f96bf0e774b7b310e89b5ee3130bd54b7fedfccb7b65754e52d29e7eeb"
+    },
+    {
+      "name": "index.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/tools-to-editor.index.js",
+      "destination": "plugins/tools-to-editor",
+      "sha256": "acc228b6e31ba5dccd8a0f4ee7abb51dbff88eae283c6f26c27262f930d14f51"
+    },
+    {
+      "name": "plugin.json",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/tools-to-editor.plugin.json",
+      "destination": "plugins/tools-to-editor",
+      "sha256": "badf12d357c4ef5e307dc29c7809b7183e0ccb9c2ef2c07e3028135ebdce8ed2"
+    },
+    {
+      "name": "window.js",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/tools-to-editor.window.js",
+      "destination": "plugins/tools-to-editor",
+      "sha256": "008e865db360c20d890865e087ac7b5431f48bb3711d82eea166fcd93fdf011e"
     },
     {
       "name": "index.js",
