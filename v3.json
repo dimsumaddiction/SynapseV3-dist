@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "notes": "- Fixed Synapse closing when you hop to another server\n- Several games at once: another account's game gets its own place in Synapse\n- Ten new plugins: Stop, Run selection, Error lines, Game autocomplete, Game snapshots, Game memory, Tab history, Tools to editor, Script warnings and Script settings\n- Packages, an experimental setting: scripts can use shared code from GitHub\n- Scripts can add their own buttons to Synapse\n- Sounds when a game connects or disconnects, you fold a list or pick a game. You can turn them off in Settings\n- GitHub: log in and out in Settings\n- Port Bridge: finds more executors, and you can choose a folder yourself",
+  "version": "1.0.15",
+  "notes": "- Fixed saved places that wouldn't open in Studio in games with voice chat\n- Fixed saves that could end up as 0 KB\n- Fixed Decompile Scripts when saving a place\n- Saving now tells you what went wrong instead of getting stuck",
   "files": [
     {
       "name": "MQXNY2zj91r.exe",
@@ -76,9 +76,9 @@
     },
     {
       "name": "libsx_library.dll",
-      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.14/libsx_library.dll",
+      "url": "https://github.com/dimsumaddiction/SynapseV3-dist/releases/download/libsx-v1.0.15/libsx_library.dll",
       "destination": "bin",
-      "sha256": "fe1c1263d9b7ac3a485c602525a53097e279e1a192616e5a6cfbee34d789e04e"
+      "sha256": "2aceb6f593cefcb8798d88e140b765e0eb15432536cb1fea9a7fc2ce6165d270"
     },
     {
       "name": "Synapse.Dev.cmd",
